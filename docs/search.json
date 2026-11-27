@@ -1,10 +1,108 @@
 [
   {
+    "objectID": "pages/project/FRED-jobs.html",
+    "href": "pages/project/FRED-jobs.html",
+    "title": "Where did U.S. payroll job growth come from?",
+    "section": "",
+    "text": "Which sectors accounted for the largest changes in U.S. payroll jobs in each decade since 1980? The national total tells me whether employment rose or fell, but it leaves out the industries behind the change. I looked at several leading sectors in every decade, starting with the 1980s, and compared those gains with the losses elsewhere. That matters most in the 2000s, when some sectors added millions of jobs but the overall total still fell.\nI use monthly, seasonally adjusted nonfarm payroll employment from the Bureau of Labor Statistics, accessed through FRED. The 11 broad sectors in this project add up to total nonfarm payroll employment. For each completed decade, I subtract the January count at the start from the January count ten years later and the last comparison starts in January 2020 and ends in October 2026 which is the latest month in the saved data."
+  },
+  {
+    "objectID": "pages/project/FRED-jobs.html#how-the-job-mix-changed",
+    "href": "pages/project/FRED-jobs.html#how-the-job-mix-changed",
+    "title": "Where did U.S. payroll job growth come from?",
+    "section": "How the job mix changed",
+    "text": "How the job mix changed\n\n\n\nManufacturing’s share falls from about 21% to 8%, while private education and health services and professional and business services take larger shares.\n\n\nManufacturing occupied about one-fifth of payroll employment in January 1980. By October 2026, its share was under one-tenth. Private education and health services moved from roughly 8% to 18% over the same span. The area chart shows how the mix changed month by month, though a sector can lose share even while adding jobs if total employment grows faster.\n\n\n\nAt the six benchmark dates, manufacturing occupies less of each successive bar, while education and health and professional and business services take more space.\n\n\nThe snapshots put specific dates side by side. In October 2026, trade, transportation and utilities accounted for about 18% of jobs, private education and health services about 18%, government about 15%, and professional and business services about 14%. No single sector made up more than one-fifth of the total. The last bar shows the most recent mix of sectors.\n\n\n\nManufacturing has the largest share decline since 1980; education and health has the largest increase.\n\n\nThe two endpoints make the biggest shifts easier to read. Manufacturing lost roughly 13 percentage points of national payroll share, while private education and health services gained about 10 points and professional and business services gained about 6. Manufacturing also had fewer jobs in absolute terms, falling from 19.3 million to 12.7 million. Trade, transportation and utilities is a useful counterexample because it lost share but added about 10.4 million jobs."
+  },
+  {
+    "objectID": "pages/project/FRED-jobs.html#which-sectors-led-each-decade",
+    "href": "pages/project/FRED-jobs.html#which-sectors-led-each-decade",
+    "title": "Where did U.S. payroll job growth come from?",
+    "section": "Which sectors led each decade?",
+    "text": "Which sectors led each decade?\nThe table shows the three largest positive net job changes in each period. Values are in millions of payroll jobs. The final column is the change across all sectors, including losses.\n\n\n\n\n\n\n\n\n\n\nPeriod\nLargest gain\nSecond\nThird\nTotal payroll change\n\n\n\n\n1980s\nTrade, transportation and utilities +4.24\nEducation and health +3.84\nProfessional and business services +3.33\n+18.40\n\n\n1990s\nProfessional and business services +5.67\nEducation and health +4.32\nTrade, transportation and utilities +3.35\n+21.82\n\n\n2000s\nEducation and health +4.73\nGovernment +1.92\nLeisure and hospitality +1.22\n−1.21\n\n\n2010s\nProfessional and business services +4.85\nEducation and health +4.68\nLeisure and hospitality +3.89\n+22.23\n\n\n2020s, through Oct 2026\nEducation and health +3.55\nProfessional and business services +1.13\nTrade, transportation and utilities +1.04\n+7.26\n\n\n\nThe 1980s were led by trade, transportation and utilities, with private education and health services and professional and business services close behind. Professional and business services moved into first place in the 1990s and again in the 2010s. Private education and health services stayed in the top three in every period. The 2020s cover fewer years than the others so the totals in this decade shouldn’t be compared.\n\n\n\nMost sectors add jobs in the 1980s and 1990s. Manufacturing’s large share in the 2000s loss outweighs several gains. Every sector adds jobs in the 2010s.\n\n\nThe bars show that in the 2000s, private education and health services gained 4.7 million jobs, but manufacturing lost 5.8 million and trade, transportation and utilities lost another 1.6 million. This might be because of the financial crisis or other negative economic events in the 2000s. The 2010s are a complete 180 as every sector ended higher than it started, although the gains varied a lot in size.\n\n\n\nEducation and health stays in the top two for net gains, while trade, transportation and utilities falls from first in the 1980s to 10th in the 2000s.\n\n\nThe ranking chart helps me see who stayed near the top and who moved around. Private education and health services never fell below 2nd. Trade, transportation and utilities went from first in the 1980s to 10th in the 2000s, then returned to 3rd in the 2020s. The bar chart and table give the job counts too because just having solely the rank wouldn’t give enough nuance to how far sectors were falling or gaining.\n\n\n\nManufacturing loses payroll share in every period, while private education and health services gains share in every period.\n\n\nThis chart measures percentage-point changes in each sector’s share of total jobs, rather than changes in job counts. Manufacturing lost nearly five points of share in the 1980s and more than four in the 2000s. Private education and health services gained share in every period. Government shows why I kept both measures because it added 290,000 jobs in the 2010s but lost about 2.3 percentage points of share because other sectors grew faster."
+  },
+  {
+    "objectID": "pages/project/FRED-jobs.html#why-the-2000s-ended-lower",
+    "href": "pages/project/FRED-jobs.html#why-the-2000s-ended-lower",
+    "title": "Where did U.S. payroll job growth come from?",
+    "section": "Why the 2000s ended lower",
+    "text": "Why the 2000s ended lower\n\n\n\nLarge gains in education and health and government are outweighed by manufacturing and other sector losses, leaving the 2000s down about 1.2 million jobs.\n\n\nThe waterfall adds each sector’s gain or loss to a running total. Private education and health services, government, and leisure and hospitality all grew. Manufacturing’s loss was larger than any single sector’s gain, and the combined result was a decline of about 1.2 million payroll jobs between January 2000 and January 2010. As a result, it shows that the decade ended off worse than it started probably because of the financial crisis or other economic problems.\n\n\n\nManufacturing has frequent January-to-January losses, while education and health declines only in the comparison ending January 2021.\n\n\nLooking at one year at a time fills in some of what a decade total hides. Manufacturing had negative January-to-January changes in 28 of the 46 comparisons, including large losses in the early 1980s, early 2000s, and around the 2007–2009 recession. Private education and health services was positive in 45 of 46 comparisons. Its one decline was in the period ending January 2021."
+  },
+  {
+    "objectID": "pages/project/FRED-jobs.html#looking-across-the-whole-period",
+    "href": "pages/project/FRED-jobs.html#looking-across-the-whole-period",
+    "title": "Where did U.S. payroll job growth come from?",
+    "section": "Looking across the whole period",
+    "text": "Looking across the whole period\n\n\n\nEducation and health and professional and business services rise sharply, manufacturing ends below its 1980 level, and trade, transportation and utilities grows more gradually.\n\n\nThe monthly lines show that the long-run changes did not happen at a steady pace. Private education and health services grew from 6.9 million to 28.1 million jobs, while professional and business services rose from 7.5 million to 22.6 million. Manufacturing moved from 19.3 million down to 12.7 million. Trade, transportation and utilities also grew, from 18.5 million to 28.8 million, despite its smaller share of the national total.\n\n\n\nManufacturing starts as the largest sector and loses jobs, while education and health starts much smaller and gains the most by 2026.\n\n\nThe scatterplot compares a sector’s share in January 1980 with its net job change through October 2026. Manufacturing started as the largest sector but is far below zero on the change axis. Private education and health services started at less than half manufacturing’s share and ended with the biggest gain, about 21.1 million jobs. Although these endpoints describe what changed, they don’t tell us why one sector grew and another contracted although we can take an educated guess that general large economic events were instrumental to these changes."
+  },
+  {
+    "objectID": "pages/project/FRED-jobs.html#what-i-take-from-the-charts",
+    "href": "pages/project/FRED-jobs.html#what-i-take-from-the-charts",
+    "title": "Where did U.S. payroll job growth come from?",
+    "section": "What I take from the charts",
+    "text": "What I take from the charts\nThere’s no single sector that explains every decade. Trade, transportation and utilities led the 1980s. Professional and business services led the 1990s and 2010s. Private education and health services led the 2000s and part of the 2020s and placed in the top three throughout. At the same time, manufacturing’s share fell across every period. The 2000s are the clearest reminder that a few large gains don’t guarantee growth in the overall total when other sectors lose even more jobs.\nThese results have their limitations though. Payroll jobs are counted instead of unique workers and don’t cover self-employment or all other types of work. Each sector is broad enough to contain very different jobs which adds to the fact that we shouldn’t make any assumptions on the causes of these changes without more evidence. The decade figures compare two dates and can miss swings in between and the 2020s comparison needs 4 more years to make grand total comparisons. I can describe where the net changes occurred with this data and take some guesses as I did blaming the financial crisis for the manufacturing job losses in the 2000s and overall bad jobs decade. But the charts alone can’t establish what caused them and we need more supportive evidence and reasoning to make an argument for any specific case in the data.\nData and code: BLS Current Employment Statistics series accessed through FRED. The download, cleaning, decade comparison, and plot scripts are included with this project. Raw and cleaned Rds files are in the data folder."
+  },
+  {
+    "objectID": "pages/project/restaurant.html",
+    "href": "pages/project/restaurant.html",
+    "title": "What the restaurant visits show",
+    "section": "",
+    "text": "I wanted to see which cuisines appear most often in these 2,000 restaurant visits, then check whether the weekday and weekend mix changes by cuisine. The first chart counts visits. The second divides each cuisine’s visits into weekday and weekend shares, so a cuisine with more visits does not automatically look like it has a bigger weekend share."
+  },
+  {
+    "objectID": "pages/project/restaurant.html#which-cuisines-show-up-most",
+    "href": "pages/project/restaurant.html#which-cuisines-show-up-most",
+    "title": "What the restaurant visits show",
+    "section": "Which cuisines show up most?",
+    "text": "Which cuisines show up most?\n\n\n\nNumber of recorded restaurant visits for each cuisine, sorted from most to least\n\n\nItalian has 439 visits and Asian has 434, nearly tied at the top. Seafood has 167, the fewest in this file. This tells me how the recorded visits are distributed, but not why people chose a cuisine."
+  },
+  {
+    "objectID": "pages/project/restaurant.html#does-the-weekend-share-change",
+    "href": "pages/project/restaurant.html#does-the-weekend-share-change",
+    "title": "What the restaurant visits show",
+    "section": "Does the weekend share change?",
+    "text": "Does the weekend share change?\n\n\n\nWeekday and weekend percentages within each cuisine, with the percentages labeled inside each bar\n\n\nWeekdays account for most visits in every cuisine. Mexican and Asian have the largest weekend shares at about 31% each, while seafood has the smallest at about 25%. I sorted the bars by weekend share to make that comparison easier to see.\nThese percentages are shares of the visits in this dataset. They do not adjust for the number of weekdays and weekend days, so I would not use them alone to say when people are more likely to dine out.\nI cleaned the category labels by trimming spaces and using lowercase spelling, then set weekday before weekend for a consistent order. The cleaning step kept all 2,000 rows."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Stanley Lo",
+    "section": "",
+    "text": "I’m Stanley, a senior at Claremont McKenna College studying economics with a Data Science Sequence. I’m interested in building and investing in startups, and this site also holds my data visualization work."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Stanley Lo",
+    "section": "Education",
+    "text": "Education\nClaremont McKenna College | Claremont, CA Economics, Data Science Sequence | 2023 - 2027"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Stanley Lo",
+    "section": "Experience",
+    "text": "Experience\nNucleus | Research | Mar 2026 - Present\nEdge Case | Venture Intern | Jun 2025 - Aug 2025"
+  },
+  {
+    "objectID": "index.html#integrity-statement",
+    "href": "index.html#integrity-statement",
+    "title": "Stanley Lo",
+    "section": "Integrity Statement",
+    "text": "Integrity Statement\nThis project was written by me and without the assistance of AI."
+  },
+  {
+    "objectID": "now.html",
+    "href": "now.html",
+    "title": "Now",
+    "section": "",
+    "text": "I’m in my senior year at Claremont McKenna College studying economics with a Data Science Sequence and doing research at Nucleus. One project I’m working on is a data visualization of U.S. payroll jobs by sector, looking at where net job gains came from in each decade since the 1980s. I love playing basketball, watching the 49ers, and running and I actually just ran my first marathon on Nov. 7th, 2026."
+  },
+  {
     "objectID": "pages/project/page01.html",
     "href": "pages/project/page01.html",
     "title": "This is the pages/project/page01.qmd title",
     "section": "",
-    "text": "This is a Quarto website."
+    "text": "This is a Quarto website. This is a file for a decidated page for your website. This file is only needed if you do not build your website as a single page in pages/index.qmd"
   },
   {
     "objectID": "pages/project/page01.html#this-is-a-header",
@@ -19,96 +117,5 @@
     "title": "This is the pages/project/page01.qmd title",
     "section": "Plot Header",
     "text": "Plot Header"
-  },
-  {
-    "objectID": "now.html",
-    "href": "now.html",
-    "title": "This is my now.qmd page title",
-    "section": "",
-    "text": "This is a Quarto website."
-  },
-  {
-    "objectID": "now.html#this-is-a-header",
-    "href": "now.html#this-is-a-header",
-    "title": "This is my now.qmd page title",
-    "section": "This is a header",
-    "text": "This is a header\nWith content …\n\nAnd a sub-header\nAnd more content …\nMy Now page\nMy Project page\nGo back home"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "My Name",
-    "section": "",
-    "text": "I am a … blah blah"
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "My Name",
-    "section": "Education",
-    "text": "Education\nInstitution | City, State B.A in Degree | start - finish"
-  },
-  {
-    "objectID": "index.html#experience",
-    "href": "index.html#experience",
-    "title": "My Name",
-    "section": "Experience",
-    "text": "Experience\nOrganization A | Title | start - finish\nOrganization b | Title | start - finish"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "This is the about.qmd page title",
-    "section": "",
-    "text": "This is a Quarto website."
-  },
-  {
-    "objectID": "about.html#this-is-a-header",
-    "href": "about.html#this-is-a-header",
-    "title": "This is the about.qmd page title",
-    "section": "This is a header",
-    "text": "This is a header\nWith content …\n\nAnd a sub-header\nAnd more content …"
-  },
-  {
-    "objectID": "pages/project/index.html",
-    "href": "pages/project/index.html",
-    "title": "This is the pages/project/index page title",
-    "section": "",
-    "text": "This is a Quarto website."
-  },
-  {
-    "objectID": "pages/project/index.html#this-is-a-header",
-    "href": "pages/project/index.html#this-is-a-header",
-    "title": "This is the pages/project/index page title",
-    "section": "This is a header",
-    "text": "This is a header\nWith content …\n\nAnd a sub-header\nAnd more content …\n\n\nAnd a code block"
-  },
-  {
-    "objectID": "pages/project/index.html#plot-header",
-    "href": "pages/project/index.html#plot-header",
-    "title": "This is the pages/project/index page title",
-    "section": "Plot Header",
-    "text": "Plot Header\n\n\n\nCaption Text"
-  },
-  {
-    "objectID": "pages/project/index.html#plot-explanation",
-    "href": "pages/project/index.html#plot-explanation",
-    "title": "This is the pages/project/index page title",
-    "section": "Plot Explanation",
-    "text": "Plot Explanation\nBlah, blah, blah …"
-  },
-  {
-    "objectID": "pages/project/index.html#plot-header-1",
-    "href": "pages/project/index.html#plot-header-1",
-    "title": "This is the pages/project/index page title",
-    "section": "Plot Header",
-    "text": "Plot Header\n\n\n\nCaption Text"
-  },
-  {
-    "objectID": "pages/project/index.html#plot-explanation-1",
-    "href": "pages/project/index.html#plot-explanation-1",
-    "title": "This is the pages/project/index page title",
-    "section": "Plot Explanation",
-    "text": "Plot Explanation\nBlah, blah, blah …"
   }
 ]

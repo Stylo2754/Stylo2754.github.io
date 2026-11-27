@@ -19,12 +19,12 @@ about:
 
 ---
 
-I'm Stanley, a Senior at Claremont McKenna College studying Econ w/Data Science Sequence and interested in building & investing in startups.
+I'm Stanley, a senior at Claremont McKenna College studying economics with a Data Science Sequence. I'm interested in building and investing in startups, and this site also holds my data visualization work.
 
 ## Education
 
 Claremont McKenna College | Claremont, CA
-B.A in Degree | 2023 - 2027
+Economics, Data Science Sequence | 2023 - 2027
 
 ## Experience
 
@@ -32,3 +32,6 @@ Nucleus | Research | Mar 2026 - Present
 
 Edge Case | Venture Intern | Jun 2025 - Aug 2025
 
+## Integrity Statement
+
+This project was written by me and without the assistance of AI.

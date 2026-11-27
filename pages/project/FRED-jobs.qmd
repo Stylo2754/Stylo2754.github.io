@@ -1,0 +1,76 @@
+---
+title: "Where did U.S. payroll job growth come from?"
+author: "Stanley Lo"
+---
+
+Which sectors accounted for the largest changes in U.S. payroll jobs in each decade since 1980? The national total tells me whether employment rose or fell, but it leaves out the industries behind the change. I looked at several leading sectors in every decade, starting with the 1980s, and compared those gains with the losses elsewhere. That matters most in the 2000s, when some sectors added millions of jobs but the overall total still fell.
+
+I use monthly, seasonally adjusted nonfarm payroll employment from the Bureau of Labor Statistics, accessed through FRED. The 11 broad sectors in this project add up to total nonfarm payroll employment. For each completed decade, I subtract the January count at the start from the January count ten years later and the last comparison starts in January 2020 and ends in October 2026 which is the latest month in the saved data.
+
+## How the job mix changed
+
+![Manufacturing's share falls from about 21% to 8%, while private education and health services and professional and business services take larger shares.](figs/jobs_share_area.png){width=100% fig-alt="Manufacturing's share of U.S. payroll jobs falls from about 21% in 1980 to 8% in 2026, while private education and health services and professional and business services gain share."}
+
+Manufacturing occupied about one-fifth of payroll employment in January 1980. By October 2026, its share was under one-tenth. Private education and health services moved from roughly 8% to 18% over the same span. The area chart shows how the mix changed month by month, though a sector can lose share even while adding jobs if total employment grows faster.
+
+![At the six benchmark dates, manufacturing occupies less of each successive bar, while education and health and professional and business services take more space.](figs/jobs_mix_snapshots.png){width=100% fig-alt="Six stacked bars from January 1980 to October 2026 show manufacturing shrinking as a portion of total payrolls and private education and health services expanding."}
+
+The snapshots put specific dates side by side. In October 2026, trade, transportation and utilities accounted for about 18% of jobs, private education and health services about 18%, government about 15%, and professional and business services about 14%. No single sector made up more than one-fifth of the total. The last bar shows the most recent mix of sectors.
+
+![Manufacturing has the largest share decline since 1980; education and health has the largest increase.](figs/jobs_share_dumbbell.png){width=100% fig-alt="Between January 1980 and October 2026, manufacturing's payroll share falls roughly 13 percentage points, private education and health services rises about 10 points, and professional and business services rises about 6 points."}
+
+The two endpoints make the biggest shifts easier to read. Manufacturing lost roughly 13 percentage points of national payroll share, while private education and health services gained about 10 points and professional and business services gained about 6. Manufacturing also had fewer jobs in absolute terms, falling from 19.3 million to 12.7 million. Trade, transportation and utilities is a useful counterexample because it lost share but added about 10.4 million jobs.
+
+## Which sectors led each decade?
+
+The table shows the three largest positive net job changes in each period. Values are in millions of payroll jobs. The final column is the change across all sectors, including losses.
+
+| Period | Largest gain | Second | Third | Total payroll change |
+|:--|:--|:--|:--|--:|
+| 1980s | Trade, transportation and utilities +4.24 | Education and health +3.84 | Professional and business services +3.33 | +18.40 |
+| 1990s | Professional and business services +5.67 | Education and health +4.32 | Trade, transportation and utilities +3.35 | +21.82 |
+| 2000s | Education and health +4.73 | Government +1.92 | Leisure and hospitality +1.22 | −1.21 |
+| 2010s | Professional and business services +4.85 | Education and health +4.68 | Leisure and hospitality +3.89 | +22.23 |
+| 2020s, through Oct 2026 | Education and health +3.55 | Professional and business services +1.13 | Trade, transportation and utilities +1.04 | +7.26 |
+
+The 1980s were led by trade, transportation and utilities, with private education and health services and professional and business services close behind. Professional and business services moved into first place in the 1990s and again in the 2010s. Private education and health services stayed in the top three in every period. The 2020s cover fewer years than the others so the totals in this decade shouldn't be compared.
+
+![Most sectors add jobs in the 1980s and 1990s. Manufacturing's large share in the 2000s loss outweighs several gains. Every sector adds jobs in the 2010s.](figs/jobs_decade_bars.png){width=100% fig-alt="Sector bars are mostly positive in the 1980s and 1990s, manufacturing loses nearly 5.8 million jobs in the 2000s, and all 11 sectors show gains in the 2010s."}
+
+The bars show that in the 2000s, private education and health services gained 4.7 million jobs, but manufacturing lost 5.8 million and trade, transportation and utilities lost another 1.6 million. This might be because of the financial crisis or other negative economic events in the 2000s. The 2010s are a complete 180 as every sector ended higher than it started, although the gains varied a lot in size.
+
+![Education and health stays in the top two for net gains, while trade, transportation and utilities falls from first in the 1980s to 10th in the 2000s.](figs/jobs_growth_ranks.png){width=100% fig-alt="Private education and health services ranks first or second for net job gains in every period and trade, transportation and utilities ranks first in the 1980s, 10th in the 2000s, and 3rd in the partial 2020s."}
+
+The ranking chart helps me see who stayed near the top and who moved around. Private education and health services never fell below 2nd. Trade, transportation and utilities went from first in the 1980s to 10th in the 2000s, then returned to 3rd in the 2020s. The bar chart and table give the job counts too because just having solely the rank wouldn't give enough nuance to how far sectors were falling or gaining.
+
+![Manufacturing loses payroll share in every period, while private education and health services gains share in every period.](figs/jobs_share_heatmap.png){width=100% fig-alt="Manufacturing's share declines in all five periods, with the largest drops in the 1980s and 2000s. Private education and health services gains share in all five."}
+
+This chart measures percentage-point changes in each sector's share of total jobs, rather than changes in job counts. Manufacturing lost nearly five points of share in the 1980s and more than four in the 2000s. Private education and health services gained share in every period. Government shows why I kept both measures because it added 290,000 jobs in the 2010s but lost about 2.3 percentage points of share because other sectors grew faster.
+
+## Why the 2000s ended lower
+
+![Large gains in education and health and government are outweighed by manufacturing and other sector losses, leaving the 2000s down about 1.2 million jobs.](figs/jobs_2000s_waterfall.png){width=100% fig-alt="The 2000s waterfall rises with a 4.7 million job gain in education and health, then falls with losses including 5.8 million in manufacturing, ending 1.2 million jobs below January 2000."}
+
+The waterfall adds each sector's gain or loss to a running total. Private education and health services, government, and leisure and hospitality all grew. Manufacturing's loss was larger than any single sector's gain, and the combined result was a decline of about 1.2 million payroll jobs between January 2000 and January 2010. As a result, it shows that the decade ended off worse than it started probably because of the financial crisis or other economic problems. 
+
+![Manufacturing has frequent January-to-January losses, while education and health declines only in the comparison ending January 2021.](figs/jobs_annual_changes.png){width=100% fig-alt="Across 46 January-to-January comparisons, manufacturing loses jobs in 28 years and private education and health services loses jobs only once, in the comparison ending January 2021."}
+
+Looking at one year at a time fills in some of what a decade total hides. Manufacturing had negative January-to-January changes in 28 of the 46 comparisons, including large losses in the early 1980s, early 2000s, and around the 2007–2009 recession. Private education and health services was positive in 45 of 46 comparisons. Its one decline was in the period ending January 2021.
+
+## Looking across the whole period
+
+![Education and health and professional and business services rise sharply, manufacturing ends below its 1980 level, and trade, transportation and utilities grows more gradually.](figs/jobs_sector_lines.png){width=100% fig-alt="From 1980 to October 2026, private education and health services and professional and business services each gain over 15 million jobs and manufacturing falls by about 6.6 million, while trade, transportation and utilities gains about 10.4 million."}
+
+The monthly lines show that the long-run changes did not happen at a steady pace. Private education and health services grew from 6.9 million to 28.1 million jobs, while professional and business services rose from 7.5 million to 22.6 million. Manufacturing moved from 19.3 million down to 12.7 million. Trade, transportation and utilities also grew, from 18.5 million to 28.8 million, despite its smaller share of the national total.
+
+![Manufacturing starts as the largest sector and loses jobs, while education and health starts much smaller and gains the most by 2026.](figs/jobs_start_size_scatter.png){width=100% fig-alt="Manufacturing starts with about 21% of payroll jobs in 1980 and loses 6.6 million jobs by October 2026 and private education and health services starts near 8% and gains 21.1 million."}
+
+The scatterplot compares a sector's share in January 1980 with its net job change through October 2026. Manufacturing started as the largest sector but is far below zero on the change axis. Private education and health services started at less than half manufacturing's share and ended with the biggest gain, about 21.1 million jobs. Although these endpoints describe what changed, they don't tell us why one sector grew and another contracted although we can take an educated guess that general large economic events were instrumental to these changes.
+
+## What I take from the charts
+
+There's no single sector that explains every decade. Trade, transportation and utilities led the 1980s. Professional and business services led the 1990s and 2010s. Private education and health services led the 2000s and part of the 2020s and placed in the top three throughout. At the same time, manufacturing's share fell across every period. The 2000s are the clearest reminder that a few large gains don't guarantee growth in the overall total when other sectors lose even more jobs.
+
+These results have their limitations though. Payroll jobs are counted instead of unique workers and don't cover self-employment or all other types of work. Each sector is broad enough to contain very different jobs which adds to the fact that we shouldn't make any assumptions on the causes of these changes without more evidence. The decade figures compare two dates and can miss swings in between and the 2020s comparison needs 4 more years to make grand total comparisons. I can describe where the net changes occurred with this data and take some guesses as I did blaming the financial crisis for the manufacturing job losses in the 2000s and overall bad jobs decade. But the charts alone can't establish what caused them and we need more supportive evidence and reasoning to make an argument for any specific case in the data.
+
+**Data and code:** [BLS Current Employment Statistics](https://www.bls.gov/ces/) series accessed through [FRED](https://fred.stlouisfed.org/). The [download](src/data/fred_jobs_download.R), [cleaning](src/data/fred_jobs_cleaning.R), [decade comparison](src/data/fred_jobs_decade_changes.R), and [plot](src/data/fred_jobs_plots.R) scripts are included with this project. Raw and cleaned Rds files are in the data folder.
