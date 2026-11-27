@@ -790,8 +790,7 @@ jobs_start_size_scatter <- ggplot(
     color = "grey20",
     box.padding = 0.45,
     point.padding = 0.3,
-    min.segment.length = 0,
-    segment.color = "grey65",
+    segment.color = NA,
     max.overlaps = Inf,
     seed = 42
   ) +
