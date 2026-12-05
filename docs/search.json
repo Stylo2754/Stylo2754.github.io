@@ -1,5 +1,61 @@
 [
   {
+    "objectID": "pages/project/restaurant.html",
+    "href": "pages/project/restaurant.html",
+    "title": "What the restaurant visits show",
+    "section": "",
+    "text": "I wanted to see which cuisines appear most often in these 2,000 restaurant visits, then check whether the weekday and weekend mix changes by cuisine. The first chart counts visits. The second divides each cuisine’s visits into weekday and weekend shares, so a cuisine with more visits does not automatically look like it has a bigger weekend share."
+  },
+  {
+    "objectID": "pages/project/restaurant.html#which-cuisines-show-up-most",
+    "href": "pages/project/restaurant.html#which-cuisines-show-up-most",
+    "title": "What the restaurant visits show",
+    "section": "Which cuisines show up most?",
+    "text": "Which cuisines show up most?\n\n\n\nNumber of recorded restaurant visits for each cuisine, sorted from most to least\n\n\nItalian has 439 visits and Asian has 434, nearly tied at the top. Seafood has 167, the fewest in this file. This tells me how the recorded visits are distributed, but not why people chose a cuisine."
+  },
+  {
+    "objectID": "pages/project/restaurant.html#does-the-weekend-share-change",
+    "href": "pages/project/restaurant.html#does-the-weekend-share-change",
+    "title": "What the restaurant visits show",
+    "section": "Does the weekend share change?",
+    "text": "Does the weekend share change?\n\n\n\nWeekday and weekend percentages within each cuisine, with the percentages labeled inside each bar\n\n\nWeekdays account for most visits in every cuisine. Mexican and Asian have the largest weekend shares at about 31% each, while seafood has the smallest at about 25%. I sorted the bars by weekend share to make that comparison easier to see.\nThese percentages are shares of the visits in this dataset. They do not adjust for the number of weekdays and weekend days, so I would not use them alone to say when people are more likely to dine out.\nI cleaned the category labels by trimming spaces and using lowercase spelling, then set weekday before weekend for a consistent order. The cleaning step kept all 2,000 rows."
+  },
+  {
+    "objectID": "now.html",
+    "href": "now.html",
+    "title": "Now",
+    "section": "",
+    "text": "I’m in my senior year at Claremont McKenna College studying economics with a Data Science Sequence and doing research at Nucleus. One project I’m working on is a data visualization of U.S. payroll jobs by sector, looking at where net job gains came from in each decade since the 1980s. I love playing basketball, watching the 49ers, and running and I actually just ran my first marathon on Nov. 7th, 2026."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Stanley Lo",
+    "section": "",
+    "text": "I’m Stanley, a senior at Claremont McKenna College studying economics with a Data Science Sequence. I’m interested in building and investing in startups, and this site also holds my data visualization work."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Stanley Lo",
+    "section": "Education",
+    "text": "Education\nClaremont McKenna College | Claremont, CA Economics, Data Science Sequence | 2023 - 2027"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Stanley Lo",
+    "section": "Experience",
+    "text": "Experience\nNucleus | Research | Mar 2026 - Present\nEdge Case | Venture Intern | Jun 2025 - Aug 2025"
+  },
+  {
+    "objectID": "index.html#integrity-statement",
+    "href": "index.html#integrity-statement",
+    "title": "Stanley Lo",
+    "section": "Integrity Statement",
+    "text": "Integrity Statement\nThis project was written by me and without the assistance of AI."
+  },
+  {
     "objectID": "pages/project/FRED-jobs.html",
     "href": "pages/project/FRED-jobs.html",
     "title": "Where did U.S. payroll job growth come from?",
@@ -39,83 +95,6 @@
     "href": "pages/project/FRED-jobs.html#what-i-take-from-the-charts",
     "title": "Where did U.S. payroll job growth come from?",
     "section": "What I take from the charts",
-    "text": "What I take from the charts\nThere’s no single sector that explains every decade. Trade, transportation and utilities led the 1980s. Professional and business services led the 1990s and 2010s. Private education and health services led the 2000s and part of the 2020s and placed in the top three throughout. At the same time, manufacturing’s share fell across every period. The 2000s are the clearest reminder that a few large gains don’t guarantee growth in the overall total when other sectors lose even more jobs.\nThese results have their limitations though. Payroll jobs are counted instead of unique workers and don’t cover self-employment or all other types of work. Each sector is broad enough to contain very different jobs which adds to the fact that we shouldn’t make any assumptions on the causes of these changes without more evidence. The decade figures compare two dates and can miss swings in between and the 2020s comparison needs 4 more years to make grand total comparisons. I can describe where the net changes occurred with this data and take some guesses as I did blaming the financial crisis for the manufacturing job losses in the 2000s and overall bad jobs decade. But the charts alone can’t establish what caused them and we need more supportive evidence and reasoning to make an argument for any specific case in the data.\nData and code: BLS Current Employment Statistics series accessed through FRED. The download, cleaning, decade comparison, and plot scripts are included with this project. Raw and cleaned Rds files are in the data folder."
-  },
-  {
-    "objectID": "pages/project/restaurant.html",
-    "href": "pages/project/restaurant.html",
-    "title": "What the restaurant visits show",
-    "section": "",
-    "text": "I wanted to see which cuisines appear most often in these 2,000 restaurant visits, then check whether the weekday and weekend mix changes by cuisine. The first chart counts visits. The second divides each cuisine’s visits into weekday and weekend shares, so a cuisine with more visits does not automatically look like it has a bigger weekend share."
-  },
-  {
-    "objectID": "pages/project/restaurant.html#which-cuisines-show-up-most",
-    "href": "pages/project/restaurant.html#which-cuisines-show-up-most",
-    "title": "What the restaurant visits show",
-    "section": "Which cuisines show up most?",
-    "text": "Which cuisines show up most?\n\n\n\nNumber of recorded restaurant visits for each cuisine, sorted from most to least\n\n\nItalian has 439 visits and Asian has 434, nearly tied at the top. Seafood has 167, the fewest in this file. This tells me how the recorded visits are distributed, but not why people chose a cuisine."
-  },
-  {
-    "objectID": "pages/project/restaurant.html#does-the-weekend-share-change",
-    "href": "pages/project/restaurant.html#does-the-weekend-share-change",
-    "title": "What the restaurant visits show",
-    "section": "Does the weekend share change?",
-    "text": "Does the weekend share change?\n\n\n\nWeekday and weekend percentages within each cuisine, with the percentages labeled inside each bar\n\n\nWeekdays account for most visits in every cuisine. Mexican and Asian have the largest weekend shares at about 31% each, while seafood has the smallest at about 25%. I sorted the bars by weekend share to make that comparison easier to see.\nThese percentages are shares of the visits in this dataset. They do not adjust for the number of weekdays and weekend days, so I would not use them alone to say when people are more likely to dine out.\nI cleaned the category labels by trimming spaces and using lowercase spelling, then set weekday before weekend for a consistent order. The cleaning step kept all 2,000 rows."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Stanley Lo",
-    "section": "",
-    "text": "I’m Stanley, a senior at Claremont McKenna College studying economics with a Data Science Sequence. I’m interested in building and investing in startups, and this site also holds my data visualization work."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Stanley Lo",
-    "section": "Education",
-    "text": "Education\nClaremont McKenna College | Claremont, CA Economics, Data Science Sequence | 2023 - 2027"
-  },
-  {
-    "objectID": "index.html#experience",
-    "href": "index.html#experience",
-    "title": "Stanley Lo",
-    "section": "Experience",
-    "text": "Experience\nNucleus | Research | Mar 2026 - Present\nEdge Case | Venture Intern | Jun 2025 - Aug 2025"
-  },
-  {
-    "objectID": "index.html#integrity-statement",
-    "href": "index.html#integrity-statement",
-    "title": "Stanley Lo",
-    "section": "Integrity Statement",
-    "text": "Integrity Statement\nThis project was written by me and without the assistance of AI."
-  },
-  {
-    "objectID": "now.html",
-    "href": "now.html",
-    "title": "Now",
-    "section": "",
-    "text": "I’m in my senior year at Claremont McKenna College studying economics with a Data Science Sequence and doing research at Nucleus. One project I’m working on is a data visualization of U.S. payroll jobs by sector, looking at where net job gains came from in each decade since the 1980s. I love playing basketball, watching the 49ers, and running and I actually just ran my first marathon on Nov. 7th, 2026."
-  },
-  {
-    "objectID": "pages/project/page01.html",
-    "href": "pages/project/page01.html",
-    "title": "This is the pages/project/page01.qmd title",
-    "section": "",
-    "text": "This is a Quarto website. This is a file for a decidated page for your website. This file is only needed if you do not build your website as a single page in pages/index.qmd"
-  },
-  {
-    "objectID": "pages/project/page01.html#this-is-a-header",
-    "href": "pages/project/page01.html#this-is-a-header",
-    "title": "This is the pages/project/page01.qmd title",
-    "section": "This is a header",
-    "text": "This is a header\nWith content …\n\nAnd a sub-header\nAnd more content …\nalong with full URL links https://quarto.org/docs/websites or labelled Claremont McKenna College links.\n\n\nAnd a code block"
-  },
-  {
-    "objectID": "pages/project/page01.html#plot-header",
-    "href": "pages/project/page01.html#plot-header",
-    "title": "This is the pages/project/page01.qmd title",
-    "section": "Plot Header",
-    "text": "Plot Header"
+    "text": "What I take from the charts\nThere’s no single sector that explains every decade. Trade, transportation and utilities led the 1980s. Professional and business services led the 1990s and 2010s. Private education and health services led the 2000s and part of the 2020s and placed in the top three throughout. At the same time, manufacturing’s share fell across every period. The 2000s are the clearest reminder that a few large gains don’t guarantee growth in the overall total when other sectors lose even more jobs.\nThese results have their limitations though. Payroll jobs are counted instead of unique workers and don’t cover self-employment or all other types of work. Each sector is broad enough to contain very different jobs which adds to the fact that we shouldn’t make any assumptions on the causes of these changes without more evidence. The decade figures compare two dates and can miss swings in between and the 2020s comparison needs 4 more years to make grand total comparisons. I can describe where the net changes occurred with this data and take some guesses as I did blaming the financial crisis for the manufacturing job losses in the 2000s and overall bad jobs decade. But the charts alone can’t establish what caused them and we need more supportive evidence and reasoning to make an argument for any specific case in the data.\nData and code: BLS Current Employment Statistics series accessed through FRED. The download, cleaning, decade comparison, and plot scripts are included with this project."
   }
 ]

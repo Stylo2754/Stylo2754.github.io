@@ -74,6 +74,11 @@ jobs_share_plot <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     legend.position = "right"
   )
 
@@ -147,6 +152,11 @@ jobs_decade_plot <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     legend.position = "top",
     panel.grid.minor = element_blank()
   )
@@ -216,6 +226,11 @@ jobs_share_heatmap <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     panel.grid = element_blank(),
     legend.position = "right"
   )
@@ -281,6 +296,11 @@ jobs_sector_lines <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     legend.position = "bottom",
     panel.grid.minor = element_blank()
   ) +
@@ -382,6 +402,11 @@ jobs_mix_snapshots <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     legend.position = "right",
     panel.grid.major.x = element_blank()
   )
@@ -587,6 +612,11 @@ jobs_2000s_waterfall <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     legend.position = "top",
     panel.grid.major.x = element_blank(),
     panel.grid.minor = element_blank(),
@@ -735,6 +765,11 @@ jobs_share_dumbbell <- ggplot() +
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     legend.position = "top",
     panel.grid.minor = element_blank()
   )
@@ -825,6 +860,11 @@ jobs_start_size_scatter <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     panel.grid.minor = element_blank()
   )
 
@@ -904,6 +944,11 @@ jobs_growth_ranks <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     legend.position = "bottom",
     panel.grid.minor = element_blank()
   ) +
@@ -1017,6 +1062,11 @@ jobs_annual_changes <- ggplot(
     base_size = 11
   ) +
   theme(
+    plot.subtitle = element_text(margin = margin(b = 8)),
+    plot.title = element_text(face = "bold"),
+    axis.title = element_text(face = "bold"),
+    legend.title = element_text(face = "bold"),
+    strip.text = element_text(face = "bold"),
     panel.grid = element_blank(),
     legend.position = "right"
   )

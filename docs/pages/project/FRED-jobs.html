@@ -38,7 +38,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -163,7 +162,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Which sectors accounted for the largest changes in U.S. payroll jobs in each decade since 1980? The national total tells me whether employment rose or fell, but it leaves out the industries behind the change. I looked at several leading sectors in every decade, starting with the 1980s, and compared those gains with the losses elsewhere. That matters most in the 2000s, when some sectors added millions of jobs but the overall total still fell.</p>
 <p>I use monthly, seasonally adjusted nonfarm payroll employment from the Bureau of Labor Statistics, accessed through FRED. The 11 broad sectors in this project add up to total nonfarm payroll employment. For each completed decade, I subtract the January count at the start from the January count ten years later and the last comparison starts in January 2020 and ends in October 2026 which is the latest month in the saved data.</p>
 <section id="how-the-job-mix-changed" class="level2">
-<h2 class="anchored" data-anchor-id="how-the-job-mix-changed">How the job mix changed</h2>
+<h2 data-anchor-id="how-the-job-mix-changed">How the job mix changed</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figs/jobs_share_area.png" class="img-fluid figure-img" style="width:100.0%" alt="Manufacturing's share of U.S. payroll jobs falls from about 21% in 1980 to 8% in 2026, while private education and health services and professional and business services gain share."></p>
@@ -187,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
 <p>The two endpoints make the biggest shifts easier to read. Manufacturing lost roughly 13 percentage points of national payroll share, while private education and health services gained about 10 points and professional and business services gained about 6. Manufacturing also had fewer jobs in absolute terms, falling from 19.3 million to 12.7 million. Trade, transportation and utilities is a useful counterexample because it lost share but added about 10.4 million jobs.</p>
 </section>
 <section id="which-sectors-led-each-decade" class="level2">
-<h2 class="anchored" data-anchor-id="which-sectors-led-each-decade">Which sectors led each decade?</h2>
+<h2 data-anchor-id="which-sectors-led-each-decade">Which sectors led each decade?</h2>
 <p>The table shows the three largest positive net job changes in each period. Values are in millions of payroll jobs. The final column is the change across all sectors, including losses.</p>
 <table class="caption-top table">
 <colgroup>
@@ -268,7 +267,7 @@ ul.task-list li input[type="checkbox"] {
 <p>This chart measures percentage-point changes in each sector’s share of total jobs, rather than changes in job counts. Manufacturing lost nearly five points of share in the 1980s and more than four in the 2000s. Private education and health services gained share in every period. Government shows why I kept both measures because it added 290,000 jobs in the 2010s but lost about 2.3 percentage points of share because other sectors grew faster.</p>
 </section>
 <section id="why-the-2000s-ended-lower" class="level2">
-<h2 class="anchored" data-anchor-id="why-the-2000s-ended-lower">Why the 2000s ended lower</h2>
+<h2 data-anchor-id="why-the-2000s-ended-lower">Why the 2000s ended lower</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figs/jobs_2000s_waterfall.png" class="img-fluid figure-img" style="width:100.0%" alt="The 2000s waterfall rises with a 4.7 million job gain in education and health, then falls with losses including 5.8 million in manufacturing, ending 1.2 million jobs below January 2000."></p>
@@ -285,7 +284,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Looking at one year at a time fills in some of what a decade total hides. Manufacturing had negative January-to-January changes in 28 of the 46 comparisons, including large losses in the early 1980s, early 2000s, and around the 2007–2009 recession. Private education and health services was positive in 45 of 46 comparisons. Its one decline was in the period ending January 2021.</p>
 </section>
 <section id="looking-across-the-whole-period" class="level2">
-<h2 class="anchored" data-anchor-id="looking-across-the-whole-period">Looking across the whole period</h2>
+<h2 data-anchor-id="looking-across-the-whole-period">Looking across the whole period</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figs/jobs_sector_lines.png" class="img-fluid figure-img" style="width:100.0%" alt="From 1980 to October 2026, private education and health services and professional and business services each gain over 15 million jobs and manufacturing falls by about 6.6 million, while trade, transportation and utilities gains about 10.4 million."></p>
@@ -302,10 +301,10 @@ ul.task-list li input[type="checkbox"] {
 <p>The scatterplot compares a sector’s share in January 1980 with its net job change through October 2026. Manufacturing started as the largest sector but is far below zero on the change axis. Private education and health services started at less than half manufacturing’s share and ended with the biggest gain, about 21.1 million jobs. Although these endpoints describe what changed, they don’t tell us why one sector grew and another contracted although we can take an educated guess that general large economic events were instrumental to these changes.</p>
 </section>
 <section id="what-i-take-from-the-charts" class="level2">
-<h2 class="anchored" data-anchor-id="what-i-take-from-the-charts">What I take from the charts</h2>
+<h2 data-anchor-id="what-i-take-from-the-charts">What I take from the charts</h2>
 <p>There’s no single sector that explains every decade. Trade, transportation and utilities led the 1980s. Professional and business services led the 1990s and 2010s. Private education and health services led the 2000s and part of the 2020s and placed in the top three throughout. At the same time, manufacturing’s share fell across every period. The 2000s are the clearest reminder that a few large gains don’t guarantee growth in the overall total when other sectors lose even more jobs.</p>
 <p>These results have their limitations though. Payroll jobs are counted instead of unique workers and don’t cover self-employment or all other types of work. Each sector is broad enough to contain very different jobs which adds to the fact that we shouldn’t make any assumptions on the causes of these changes without more evidence. The decade figures compare two dates and can miss swings in between and the 2020s comparison needs 4 more years to make grand total comparisons. I can describe where the net changes occurred with this data and take some guesses as I did blaming the financial crisis for the manufacturing job losses in the 2000s and overall bad jobs decade. But the charts alone can’t establish what caused them and we need more supportive evidence and reasoning to make an argument for any specific case in the data.</p>
-<p><strong>Data and code:</strong> <a href="https://www.bls.gov/ces/">BLS Current Employment Statistics</a> series accessed through <a href="https://fred.stlouisfed.org/">FRED</a>. The <a href="src/data/fred_jobs_download.R">download</a>, <a href="src/data/fred_jobs_cleaning.R">cleaning</a>, <a href="src/data/fred_jobs_decade_changes.R">decade comparison</a>, and <a href="src/data/fred_jobs_plots.R">plot</a> scripts are included with this project. Raw and cleaned Rds files are in the data folder.</p>
+<p><strong>Data and code:</strong> <a href="https://www.bls.gov/ces/">BLS Current Employment Statistics</a> series accessed through <a href="https://fred.stlouisfed.org/">FRED</a>. The <a href="src/data/fred_jobs_download.R">download</a>, <a href="src/data/fred_jobs_cleaning.R">cleaning</a>, <a href="src/data/fred_jobs_decade_changes.R">decade comparison</a>, and <a href="src/data/fred_jobs_plots.R">plot</a> scripts are included with this project.</p>
 
 
 </section>
@@ -313,13 +312,6 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
